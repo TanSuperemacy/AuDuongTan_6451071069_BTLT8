@@ -1,0 +1,38 @@
+name: bai_tap_chuong_11
+description: Bài tập chương 11 - Lập trình ứng dụng di động
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  intl: ^0.19.0
+
+  # SQLite
+  sqflite: ^2.3.2
+  path: ^1.9.0
+
+  # File & path helpers
+  path_provider: ^2.1.2
+
+  # Image picker (Bài 6)
+  image_picker: ^1.0.7
+
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/dictionary.json
